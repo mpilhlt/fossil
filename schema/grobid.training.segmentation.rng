@@ -135,6 +135,10 @@
               <value>acknowledgement</value>
             </group>
             <group>
+              <a:documentation>Acknowledgement statement in the annex (American spelling, also accepted by GROBID)</a:documentation>
+              <value>acknowledgment</value>
+            </group>
+            <group>
               <a:documentation>Data/code availability statement</a:documentation>
               <value>availability</value>
             </group>
