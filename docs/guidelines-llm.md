@@ -78,7 +78,7 @@ Rules:
 
 ## Citation model
 
-<!-- sync: guide=f3270f76af8d148cb705fd9362297a00a8499de640fbcb1e404851430b27839f llm=e132ade4ffa25b758b1867d98351368fe083b8ad2abdd70c4416af07928acbb3 -->
+<!-- sync: guide=d9482d9ebe71c347cc0b90fbbaaaf11ab72839406234370a404d47e945ec0af6 llm=867cd3971ca363777f13449d412e27f58975a9ae4ef5131713b6ffdf76420ef8 -->
 
 Labels the inside of each `<bibl>`. All elements except `<label>` and `<lb/>` may occur any number of times, in any order. Content is the statement as it appears in the source; attributes hold the normalized value. Punctuation, "in:", brackets, connecting words and role markers stay outside tags; designators naming a unit or kind of value stay inside (see Values).
 
@@ -99,7 +99,7 @@ Labels the inside of each `<bibl>`. All elements except `<label>` and `<lb/>` ma
 | `<idno type="...">` | identifier; `@type` is one of `DOI`, `ISSN`, `arXiv`, `report` (report number), `docket`, `ECLI`, `CELEX`, `actNumber` (official number of a legislative act, "2019/790") |
 | `<ptr type="web" target="URL">` | URL as text, without "URL:" and trailing period |
 | `<note type="report">` | type or form of the publication, e.g. "Ph.D. thesis", "Technical Report" |
-| `<note>` | no attribute: fallback for any remaining non-bibliographic data, e.g. interspersed or trailing comments |
+| `<note>` | no attribute: fallback for any remaining non-bibliographic data, e.g. interspersed or trailing comments; no child elements, plain text only |
 | `<orgName type="...">` | institution that is not the issuing authority, e.g. a thesis's university; `@type` is one of `institution`, `collaboration`, `department`, `laboratory` |
 | `<authority type="...">` | court (`type="court"`), legislature (`type="legislature"`) or other issuing body of the cited work; never `<author>` or bare `<orgName>` for it; may contain `<orgName>` |
 | `<date type="decision">`, `<date type="enacted">` | date a decision was issued / a statute was enacted |
