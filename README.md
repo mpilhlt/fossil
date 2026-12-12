@@ -84,3 +84,7 @@ The structure of the data will be based on batches and will follow this structur
 
 
 
+
+## License
+
+The contents of this repository (annotation guidelines, schemas, data, scripts) are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC-BY-4.0); see [LICENSE](LICENSE).
