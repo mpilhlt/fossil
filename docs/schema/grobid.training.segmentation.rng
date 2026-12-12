@@ -27,7 +27,6 @@
       </optional>
       <zeroOrMore>
         <choice>
-          <ref name="editionStmt"/>
           <ref name="publicationStmt"/>
           <ref name="sourceDesc"/>
           <ref name="titleStmt"/>
@@ -63,29 +62,6 @@
   <define name="resp">
     <element name="resp">
       <text/>
-    </element>
-  </define>
-
-  <define name="editionStmt">
-    <element name="editionStmt">
-      <zeroOrMore>
-        <ref name="edition"/>
-      </zeroOrMore>
-    </element>
-  </define>
-
-  <define name="edition">
-    <element name="edition">
-      <interleave>
-        <text/>
-        <zeroOrMore>
-          <choice>
-            <ref name="title"/>
-            <ref name="date"/>
-            <ref name="idno"/>
-          </choice>
-        </zeroOrMore>
-      </interleave>
     </element>
   </define>
 
